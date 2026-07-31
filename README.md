@@ -1,11 +1,13 @@
-## Hi there 👋
+## Hi, I’m Pujith 
 
 <!--
 **Pujithsai7/Pujithsai7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+HI’m a student passionate about Artificial Intelligence, Machine Learning, and Deep Research.
+I enjoy understanding how intelligent systems work and building practical AI projects.
+I’m always learning, exploring new technologies, and improving my skills.ere are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
+- 🔭 I’mcurrently working on ...
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...
